@@ -1,4 +1,5 @@
 # COMP 3004 B - Design of an Elevator System Simulator
+A 14-class C++/Qt simulator with a SCAN/LOOK-style dispatch algorithm and 5 safety scenarios, including an emergency override that sends every car to a safe floor. Planned up front with UML class, sequence and state diagrams.
 
 ## Contents:
 ### Use Cases, Public Interfaces, and Discussion of design decisions + use of design patterns
