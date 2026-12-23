@@ -1,7 +1,4 @@
-# COMP 3004 B
-# Assignment 2
-# Design of an Elevator System Simulator
-# Name: Vlad Jubea
+# COMP 3004 B - Design of an Elevator System Simulator
 
 # Contents:
 ## Use Cases, Public Interfaces, and Discussion of design decisions + use of design patterns
